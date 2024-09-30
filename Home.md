@@ -1,3 +1,4 @@
 
-![Screenshot 2024-09-09 070847](https://github.com/user-attachments/assets/16657867-43f6-4831-bc53-632bd39ecb66)
+![Screenshot 2024-09-09 070847](https://github.com/user-attachments/assets/9a52b5c0-dcb6-40c2-8cae-8b24a7f52757)
+
 Welcome to the parrot-os-airgeddon-Wi-Fi-cracking wiki!
